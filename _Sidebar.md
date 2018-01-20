@@ -2,20 +2,14 @@
 * [Email is already in use](Cannot-create-account-because-email-already-exists)
 ### Common
 * [Automated email notifications](Email-Notifications)
-        - name: Renewing self-signed SSL Certs
-          url: renewing-self-signed-ssl-certs
-        - name: Restoring from backups
-          url: restoring-from-backups
-        - name: Sending Bulk Helpscout Tickets
-          url: sending-bulk-helpscout-tickets
-        - name: Sending Logs to Customer
-          url: sending-logs-to-customer
-        - name: Backups
-          url: backups
-        - name: Using Production Consoles
-          url: using-production-console
-        - name: One-off tasks with Mesos
-          url: one-off-tasks-mesos 
+* [Renewing self-signed SSL Certs](Renewing-Self-signed-SSL-Certs---Finding-Soon-to-Expire-ones)
+* [Restoring from backups](Restoring-from-backups-as-a-Compose-Engineer)
+* [Sending Bulk Helpscout Tickets](Sending-bulk-Helpscout-tickets)
+* [Sending Logs to Customer](Sending-logs-to-a-customer)
+* [Backups: backup-manager version](https://pages.github.ibm.com/compose/ops/pages/support/backup)
+* [Backups: troubleshooting failed Gru)(Troubleshooting-Failed-Backups-(Gru))
+* [Using Production Consoles](Using-the-application-&-Operator-consoles)
+* [One-off tasks with Mesos](One-off-tasks-in-Mesos)
 ### Elasticsearch
         - name: What's the Matter
           url: whats-the-matter
