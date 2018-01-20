@@ -1,6 +1,6 @@
-# Account
+### Account
       url: account
-# Common
+### Common
         - name: Automated Email Notifications
           url: automated-email-notifications
         - name: Renewing self-signed SSL Certs
@@ -17,14 +17,14 @@
           url: using-production-console
         - name: One-off tasks with Mesos
           url: one-off-tasks-mesos 
-# Elasticsearch
+### Elasticsearch
         - name: What's the Matter
           url: whats-the-matter
         - name: Troubleshooting Elasticsearch
           url: troubleshooting-elasticsearch
-# etcd
-# JanusGraph
-# MongoDB
+### etcd
+### JanusGraph
+### MongoDB
         - name: Restoring Backup
           url: restoring-gru-backup
         - name: Common Log Searches
@@ -33,7 +33,7 @@
           url: helpful-shell-commands
         - name: Troubleshooting MongoDB Imports
           url: troubleshooting-mongodb-imports
-# MongoDB Classic
+### MongoDB Classic
         - name: Resize Oplog
           url: resize-oplog
         - name: Restoring Backup
@@ -44,9 +44,9 @@
           url: moving-backup-members
         - name: Troubleshooting Failed Backups
           url: troubleshooting-failed-backups
-# MySQL
-# PostgreSQL
-# RabbitMQ
-# Redis
-# RethinkDB
-# ScyllaDB
+### MySQL
+### PostgreSQL
+### RabbitMQ
+### Redis
+### RethinkDB
+### ScyllaDB
