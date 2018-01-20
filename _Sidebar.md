@@ -16,21 +16,16 @@
 ### etcd
 ### JanusGraph
 ### MongoDB
-* [Manually Restoring Backup-Gru](Manually-restoring-a-Gru-MongoDB]
+* [Manually Restoring Backup-Gru](Manually-restoring-a-Gru-MongoDB)
 * [Common Log Searches](Mongo-Common-Log-Searches)
 * [Helpful Shell Commands](Mongoshell-Magic)
 * [Troubleshooting MongoDB Imports](Troubleshooting-MongoDB-Imports)
 ### MongoDB Classic
-        - name: Resize Oplog
-          url: resize-oplog
-        - name: Restoring Backup
-          url: restoring-classic-backup
-        - name: Manually Scaling
-          url: manually-scaling-classic
-        - name: Moving Backup Members
-          url: moving-backup-members
-        - name: Troubleshooting Failed Backups
-          url: troubleshooting-failed-backups
+* [Resize Oplog](How-to-Resize-a-Classic-MongoDB-Oplog,-the-Handcrafted-Way)
+* [Manually Restoring Backup-Classic](Manually-Restoring-a-Classic-MongoDB)
+* [Manually Scaling](Manually-Scaling-an-Elastic-Deployment)
+* [Moving Backup Members](Moving-Capsule-Members-from-an-Operator-Backup-Host-to-Another)
+* [Backups: troubleshooting failed Classic](Troubleshooting-Failed-Backups-(Mongo-Classic))
 ### MySQL
 ### PostgreSQL
 ### RabbitMQ
