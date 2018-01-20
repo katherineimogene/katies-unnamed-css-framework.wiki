@@ -7,14 +7,12 @@
 * [Sending Bulk Helpscout Tickets](Sending-bulk-Helpscout-tickets)
 * [Sending Logs to Customer](Sending-logs-to-a-customer)
 * [Backups: backup-manager version](https://pages.github.ibm.com/compose/ops/pages/support/backup)
-* [Backups: troubleshooting failed Gru)(Troubleshooting-Failed-Backups-(Gru))
+* [Backups: troubleshooting failed Gru)(Troubleshooting-Failed-Backups-Gru)
 * [Using Production Consoles](Using-the-application-&-Operator-consoles)
 * [One-off tasks with Mesos](One-off-tasks-in-Mesos)
 ### Elasticsearch
-        - name: What's the Matter
-          url: whats-the-matter
-        - name: Troubleshooting Elasticsearch
-          url: troubleshooting-elasticsearch
+* [What's the Matter Elasticsearch]([WIP]-What's-the-matter-Elasticsearch)
+* [Troubleshooting Elasticsearch](Elasticsearch-Troubleshooting)
 ### etcd
 ### JanusGraph
 ### MongoDB
