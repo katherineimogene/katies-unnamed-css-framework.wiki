@@ -7,7 +7,7 @@
 * [Sending Bulk Helpscout Tickets](Sending-bulk-Helpscout-tickets)
 * [Sending Logs to Customer](Sending-logs-to-a-customer)
 * [Backups: backup-manager version](https://pages.github.ibm.com/compose/ops/pages/support/backup)
-* [Backups: troubleshooting failed Gru)(Troubleshooting-Failed-Backups-Gru)
+* [Backups: troubleshooting failed Gru](Troubleshooting-Failed-Backups-Gru)
 * [Using Production Consoles](Using-the-application-&-Operator-consoles)
 * [One-off tasks with Mesos](One-off-tasks-in-Mesos)
 ### Elasticsearch
@@ -16,14 +16,10 @@
 ### etcd
 ### JanusGraph
 ### MongoDB
-        - name: Restoring Backup
-          url: restoring-gru-backup
-        - name: Common Log Searches
-          url: common-log-searches
-        - name: Helpful Shell Commands
-          url: helpful-shell-commands
-        - name: Troubleshooting MongoDB Imports
-          url: troubleshooting-mongodb-imports
+* [Manually Restoring Backup-Gru](Manually-restoring-a-Gru-MongoDB]
+* [Common Log Searches](Mongo-Common-Log-Searches)
+* [Helpful Shell Commands](Mongoshell-Magic)
+* [Troubleshooting MongoDB Imports](Troubleshooting-MongoDB-Imports)
 ### MongoDB Classic
         - name: Resize Oplog
           url: resize-oplog
