@@ -1,6 +1,8 @@
 ### Account
 * [Email is already in use](Cannot-create-account-because-email-already-exists)
 ### Common
+* [Connection Limits by Deployment Type](Connection-Limits-by-Deployment-type)
+* [Identifying Resource Depletion](Identifying-resource-depletion)
 * [Automated email notifications](Email-Notifications)
 * [Renewing self-signed SSL Certs](Renewing-Self-signed-SSL-Certs---Finding-Soon-to-Expire-ones)
 * [Restoring from backups](Restoring-from-backups-as-a-Compose-Engineer)
@@ -10,6 +12,7 @@
 * [Backups: troubleshooting failed Gru](Troubleshooting-Failed-Backups-Gru)
 * [Using Production Consoles](Using-the-application-&-Operator-consoles)
 * [One-off tasks with Mesos](One-off-tasks-in-Mesos)
+* [ServiceMeow Tips](Service-Now)
 ### Elasticsearch
 * [What's the Matter Elasticsearch]([WIP]-What's-the-matter-Elasticsearch)
 * [Troubleshooting Elasticsearch](Elasticsearch-Troubleshooting)
