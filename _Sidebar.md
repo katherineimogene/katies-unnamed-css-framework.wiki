@@ -1,8 +1,7 @@
 ### Account
-[Page 2](Page-2)
+* [Email is already in use](Cannot-create-account-because-email-already-exists)
 ### Common
-        - name: Automated Email Notifications
-          url: automated-email-notifications
+* [Automated email notifications](Email-Notifications)
         - name: Renewing self-signed SSL Certs
           url: renewing-self-signed-ssl-certs
         - name: Restoring from backups
